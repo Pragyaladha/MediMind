@@ -75,7 +75,7 @@ function PrescriptionContent() {
       }
 
       // First, fetch the current doctor's information
-      const doctorResponse = await fetch(`${process.env.NEXT_PUBLIC_BASE_URL}/users/me/`, {
+      const doctorResponse = await fetch(`https://medimind-backend-veby.onrender.com/users/me/`, {
         method: 'GET',
         headers: {
           'Content-Type': 'application/json',
